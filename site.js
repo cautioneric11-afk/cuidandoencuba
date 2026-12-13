@@ -1,5 +1,5 @@
 // Número de WhatsApp (formato internacional, solo dígitos, ej. 13055551234)
-var WA_NUMBER = "";
+var WA_NUMBER = "13238096325";
 // ID de Google Analytics 4 (ej. G-XXXXXXXXXX). Vacío = sin analytics.
 var GA_ID = "G-V4F770NDJY";
 

@@ -19,3 +19,8 @@
 - [Inicio](https://cuidandoencuba.com/): service overview, plans, FAQ
 - [Guía](https://cuidandoencuba.com/guia/): how to care for your parents in Cuba from the United States
 - [La Habana](https://cuidandoencuba.com/cuidado-de-ancianos-la-habana/): elderly care in Havana
+- [Home (English)](https://cuidandoencuba.com/en/): the same site in English
+- [Guide (English)](https://cuidandoencuba.com/en/guide/): how to care for your parents in Cuba from the United States
+- [Havana (English)](https://cuidandoencuba.com/en/elderly-care-havana/): elderly care in Havana
+
+The site is available in Spanish (default) and English.

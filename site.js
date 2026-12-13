@@ -17,7 +17,8 @@ var GA_ID = "G-V4F770NDJY";
   }
 
   // Botones de WhatsApp
-  var msg = encodeURIComponent("Hola, quiero información sobre el cuidado para mi familiar en Cuba.");
+  var en = (document.documentElement.lang || "").indexOf("en") === 0;
+  var msg = encodeURIComponent(en ? "Hi, I'd like information about care for my family member in Cuba." : "Hola, quiero información sobre el cuidado para mi familiar en Cuba.");
   var links = document.querySelectorAll("[data-wa]");
   for (var i = 0; i < links.length; i++) {
     var custom = links[i].getAttribute("data-wa");

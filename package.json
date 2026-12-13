@@ -1,0 +1,12 @@
+{
+  "name": "cuidandoencuba",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "dejavu-fonts-ttf": "2.37.3"
+  }
+}
